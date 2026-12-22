@@ -1,5 +1,5 @@
 # Preguntas_Interesantes
-Una pagina para preguntas que puedes hacer para hacer conversación 
+Una pagina para preguntas que puedes usar para hacer conversación 
 
 Sitio web con 200 preguntas originales para iniciar conversaciones en citas, con amigos, familia y más.
 
